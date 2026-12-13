@@ -6,10 +6,12 @@ CONF_REGION = "region"
 
 REGION_GLOBAL = "global"
 REGION_EU = "eu"
+REGION_AF = "af"
 
 API_URLS = {
     REGION_GLOBAL: "https://server.luxpowertek.com/WManage",
     REGION_EU: "https://eu.luxpowertek.com/WManage",
+    REGION_AF: "https://af.luxpowertek.com/WManage",
 }
 
 WORK_MODES = {

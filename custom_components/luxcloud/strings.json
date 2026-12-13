@@ -14,7 +14,7 @@
           "username": "The email address you use to log in to the LuxPower app or web portal.",
           "password": "Your LuxPower account password.",
           "serial_number": "Printed on the label on the side of your inverter — typically 10 characters, e.g. `2312XXXXXXXX`. Also visible in the LuxPower app under Device → Info.",
-          "region": "Choose **EU** if your inverter is registered on the European server (eu.luxpowertek.com), otherwise choose **Global**."
+          "region": "Choose **EU** if your inverter is registered on the European server (eu.luxpowertek.com), choose **AF** if you log in at af.luxpowertek.com, otherwise choose **Global**."
         }
       },
       "reauth_confirm": {
@@ -36,7 +36,7 @@
         },
         "data_description": {
           "serial_number": "Printed on the label on the side of your inverter.",
-          "region": "Choose **EU** if your inverter is on the European server, otherwise **Global**."
+          "region": "Choose **EU** if your inverter is on the European server, **AF** for the African server, otherwise **Global**."
         }
       }
     },

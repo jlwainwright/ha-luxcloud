@@ -11,6 +11,7 @@ from .const import (
     CONF_REGION,
     CONF_SERIAL,
     DOMAIN,
+    REGION_AF,
     REGION_EU,
     REGION_GLOBAL,
 )
@@ -21,7 +22,7 @@ STEP_USER_SCHEMA = vol.Schema(
         vol.Required(CONF_PASSWORD): str,
         vol.Required(CONF_SERIAL): str,
         vol.Required(CONF_REGION, default=REGION_GLOBAL): vol.In(
-            [REGION_GLOBAL, REGION_EU]
+            [REGION_GLOBAL, REGION_EU, REGION_AF]
         ),
     }
 )
@@ -144,7 +145,7 @@ class LuxCloudConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                     vol.Required(CONF_SERIAL, default=entry.data[CONF_SERIAL]): str,
                     vol.Required(
                         CONF_REGION, default=entry.data[CONF_REGION]
-                    ): vol.In([REGION_GLOBAL, REGION_EU]),
+                    ): vol.In([REGION_GLOBAL, REGION_EU, REGION_AF]),
                 }
             ),
             errors=errors,

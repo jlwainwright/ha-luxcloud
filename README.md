@@ -89,7 +89,7 @@ Go to **Settings → Devices & Services → Add Integration**, search for **LuxC
 | **Email address** | The email you use to sign in to the LuxPower app |
 | **Password** | Your LuxPower account password |
 | **Inverter serial number** | On the label on the side of the inverter, or in the LuxPower app under Device → Info |
-| **Server region** | `EU` for the European server (`eu.luxpowertek.com`), otherwise `Global` |
+| **Server region** | `EU` for the European server (`eu.luxpowertek.com`), `AF` for the African server (`af.luxpowertek.com`), otherwise `Global` |
 
 Credentials are checked before the entry is saved, so a successful submit means the connection already works.
 
@@ -221,7 +221,7 @@ A LuxPower WiFi or LAN monitoring dongle and an active internet connection are r
 <br>
 
 * Confirm the inverter shows as online in the LuxPower app
-* Try the other server region, **Global** or **EU**
+* Try the other server region, **Global**, **EU** or **AF**
 * Confirm Home Assistant has outbound internet access
 
 </details>
