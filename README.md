@@ -86,7 +86,7 @@ Go to **Settings → Devices & Services → Add Integration**, search for **LuxC
 
 | Field | Where to find it |
 |:--|:--|
-| **Email address** | The email you use to sign in to the LuxPower app |
+| **Username or email** | What you use to sign in to the LuxPower app. African server (`AF`) accounts use a username, not an email |
 | **Password** | Your LuxPower account password |
 | **Inverter serial number** | On the label on the side of the inverter, or in the LuxPower app under Device → Info |
 | **Server region** | `EU` for the European server (`eu.luxpowertek.com`), `AF` for the African server (`af.luxpowertek.com`), otherwise `Global` |
@@ -231,7 +231,7 @@ A LuxPower WiFi or LAN monitoring dongle and an active internet connection are r
 
 <br>
 
-* Recheck the email and password, both are case sensitive
+* Recheck the username/email and password, both are case sensitive
 * If you registered with Google or Apple, set a password first using **Forgot Password** in the app
 
 </details>

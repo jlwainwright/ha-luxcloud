@@ -5,13 +5,13 @@
         "title": "Connect to LuxCloud",
         "description": "Enter your **LuxPower cloud account** credentials and inverter details.\n\nDon't have an account? Download the **LuxPower** app (iOS / Android) and register for free, then add your inverter using the serial number on the label.",
         "data": {
-          "username": "Email address",
+          "username": "Username or email",
           "password": "Password",
           "serial_number": "Inverter serial number",
           "region": "Server region"
         },
         "data_description": {
-          "username": "The email address you use to log in to the LuxPower app or web portal.",
+          "username": "The username (African server accounts) or email address you use to log in to the LuxPower app or web portal.",
           "password": "Your LuxPower account password.",
           "serial_number": "Printed on the label on the side of your inverter — typically 10 characters, e.g. `2312XXXXXXXX`. Also visible in the LuxPower app under Device → Info.",
           "region": "Choose **EU** if your inverter is registered on the European server (eu.luxpowertek.com), choose **AF** if you log in at af.luxpowertek.com, otherwise choose **Global**."
@@ -21,7 +21,7 @@
         "title": "Re-authenticate LuxCloud",
         "description": "Your session has expired. Please re-enter your credentials.",
         "data": {
-          "username": "Email address",
+          "username": "Username or email",
           "password": "Password"
         }
       },
@@ -29,7 +29,7 @@
         "title": "Reconfigure LuxCloud",
         "description": "Update your credentials, serial number, or server region.",
         "data": {
-          "username": "Email address",
+          "username": "Username or email",
           "password": "Password",
           "serial_number": "Inverter serial number",
           "region": "Server region"
